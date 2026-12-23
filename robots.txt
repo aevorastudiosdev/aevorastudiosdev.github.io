@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aevorastudiosdev.github.io/sitemap.xml
+Sitemap: https://aevorastudiosdev.github.io/accountable/blog/sitemap.xml
+Sitemap: https://aevorastudiosdev.github.io/bubbleburst/sitemap.xml
+Sitemap: https://aevorastudiosdev.github.io/walkwith/sitemap.xml
